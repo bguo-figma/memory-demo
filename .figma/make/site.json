@@ -1,0 +1,10 @@
+{
+  "description": "A web application with a working preview that displays and supports interaction with its content.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
