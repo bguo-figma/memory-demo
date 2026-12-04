@@ -1,0 +1,10 @@
+{
+  "description": "A web app for viewing an interactive preview of a website, helping users explore its content and layout.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
