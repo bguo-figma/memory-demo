@@ -1,0 +1,10 @@
+{
+  "description": "A web application for viewing and interacting with a live preview, helping users quickly assess changes to a web page.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
