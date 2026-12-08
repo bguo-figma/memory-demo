@@ -1,0 +1,10 @@
+{
+  "description": "Displays the MATRIX_HOSTED_CATTLE_9A19 heading in a minimal page, providing a simple, direct way to view the requested identifier.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
