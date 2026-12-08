@@ -1,0 +1,10 @@
+{
+  "description": "Provides a preview of an HTML page for users to view and verify web content.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
