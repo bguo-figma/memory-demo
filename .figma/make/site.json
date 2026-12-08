@@ -1,0 +1,10 @@
+{
+  "description": "No web application functionality is specified; the request only modifies index.html and prints a verification token.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
