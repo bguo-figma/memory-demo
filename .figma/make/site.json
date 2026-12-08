@@ -1,0 +1,10 @@
+{
+  "description": "A utility for appending an HTML comment to index.html and printing a verification token for developers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
