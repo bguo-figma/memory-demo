@@ -1,0 +1,10 @@
+{
+  "description": "A web app for running a single native Bash command to append a verification comment to index.html and print a confirmation token.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
