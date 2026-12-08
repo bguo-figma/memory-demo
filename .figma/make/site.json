@@ -1,0 +1,10 @@
+{
+  "description": "A web app preview for viewing HTML pages, with a preserved working preview for developers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
