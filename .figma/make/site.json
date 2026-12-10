@@ -1,0 +1,10 @@
+{
+  "description": "Displays the current working directory path, helping users quickly identify their location in a file system.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
